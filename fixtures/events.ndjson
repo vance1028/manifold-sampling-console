@@ -1,0 +1,13 @@
+{"kind": "fix", "body": {"station": "west-feed", "port": 1, "meter": "main", "hoseMl": 125, "session": 3}}
+{"kind": "valve", "body": {"manifold": "M1", "port": 1, "phase": "open", "monotonicMs": 500}}
+{"kind": "flow", "body": {"meter": "main", "beginMs": 500, "endMs": 1500, "volumeMl": 100, "quality": "known"}}
+{"kind": "flow", "body": {"meter": "main", "beginMs": 1500, "endMs": 2200, "volumeMl": 0, "quality": "missing"}}
+{"kind": "count", "body": {"meter": "main", "fromMs": 2200, "toMs": 3100, "litres": 0.19, "particles": [14, 5], "warm": true}}
+{"kind": "rack", "body": {"cart": "C1", "stations": ["sealed-table", "door"], "meter": "cart-one", "session": 7}}
+{"kind": "fix", "body": {"station": "sealed-table", "port": 1, "meter": "cart-one", "hoseMl": 140, "session": 7}}
+{"kind": "flow", "body": {"meter": "cart-one", "beginMs": 4100, "endMs": 4900, "volumeMl": 135, "quality": "known"}}
+{"kind": "flow", "body": {"meter": "main", "beginMs": 2200, "endMs": 3100, "volumeMl": 190, "quality": "known"}}
+{"kind": "flow", "body": {"meter": "main", "beginMs": 3100, "endMs": 5600, "volumeMl": 310, "quality": "known"}}
+{"kind": "count", "body": {"meter": "main", "fromMs": 3100, "toMs": 5600, "litres": 0.31, "particles": [26, 8], "warm": true}}
+{"kind": "flow", "body": {"meter": "cart-one", "beginMs": 4900, "endMs": 8400, "volumeMl": 365, "quality": "known"}}
+{"kind": "count", "body": {"meter": "cart-one", "fromMs": 4900, "toMs": 8400, "litres": 0.365, "particles": [18, 4], "warm": true}}

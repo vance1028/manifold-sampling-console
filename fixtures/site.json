@@ -1,0 +1,86 @@
+{
+  "ports": [
+    {
+      "station": "west-feed",
+      "manifold": "M1",
+      "port": 1,
+      "hoseMl": 125
+    },
+    {
+      "station": "sealed-table",
+      "manifold": "M1",
+      "port": 2,
+      "hoseMl": 300
+    },
+    {
+      "station": "wrap-bench",
+      "manifold": "M1",
+      "port": 3,
+      "hoseMl": 220
+    },
+    {
+      "station": "transfer",
+      "manifold": "M1",
+      "port": 4,
+      "hoseMl": 170
+    },
+    {
+      "station": "drum",
+      "manifold": "M1",
+      "port": 5,
+      "hoseMl": 350
+    },
+    {
+      "station": "door",
+      "manifold": "C1",
+      "port": 1,
+      "hoseMl": 110
+    },
+    {
+      "station": "outfeed",
+      "manifold": "C2",
+      "port": 1,
+      "hoseMl": 110
+    }
+  ],
+  "carts": {
+    "C1": [
+      "sealed-table",
+      "door"
+    ],
+    "C2": [
+      "outfeed",
+      "west-feed"
+    ]
+  },
+  "crossChecks": [
+    {
+      "pair": [
+        "main",
+        "cart-one"
+      ],
+      "bins": [
+        0.5,
+        1
+      ],
+      "validThrough": "2027-01-14"
+    }
+  ],
+  "windows": [
+    {
+      "station": "west-feed",
+      "fromMs": 500,
+      "toMs": 6800,
+      "minMl": 350,
+      "maxGapMs": 400
+    },
+    {
+      "station": "sealed-table",
+      "fromMs": 4000,
+      "toMs": 10000,
+      "minMl": 300,
+      "maxGapMs": 200
+    }
+  ],
+  "runDate": "2027-01-10"
+}

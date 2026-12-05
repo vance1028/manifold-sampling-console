@@ -1,0 +1,5 @@
+# 设备来件
+
+计数器、流量计、阀组分别发送 JSON 行。fix 含 station、port、meter、hoseMl、session；valve 含 manifold、port、phase、monotonicMs；flow 含 meter、beginMs、endMs、volumeMl、quality，quality 为 known、invalid 或 missing；count 含 meter、fromMs、toMs、litres、particles、warm；rack 含 cart、stations、meter、session；localTick 含 boot、monotonicMs 和参考 UTC 毫秒。flow 的时间范围采用左闭右开，体积为该段累计值。阀组拒绝与实际设备代次不符的命令，仅上报当前阀位，无历史命令表。互校记录限定粒径箱和日期。资料使用合成颗粒，只用于空包装试验。
+
+终端连接本机 TCP 接收端。每条来件采用 UTF-8 JSON，行末为 LF，外层字段为 kind 和 body。TCP 分块与消息边界独立，同一次连接可以传送多条来件。现场不同设备各自连接；示例文件合并记录了多个来件来源，文件行序表示记录顺序。现场配置取自 `fixtures/site.json`。合成数据不依赖外部服务。
