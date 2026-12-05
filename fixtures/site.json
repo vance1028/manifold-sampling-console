@@ -118,5 +118,42 @@
       "to": "door",
       "durationMs": 540
     }
-  ]
+  ],
+  "windowPlans": {
+    "early": {
+      "station": "west-feed",
+      "durationMs": 3100,
+      "bins": [
+        0.5,
+        1
+      ],
+      "acceptBins": [
+        0.5,
+        1
+      ]
+    },
+    "late": {
+      "station": "sealed-table",
+      "durationMs": 1900,
+      "bins": [
+        0.5,
+        1
+      ],
+      "acceptBins": [
+        1
+      ]
+    }
+  },
+  "referenceHead": {
+    "id": "ref-11",
+    "maximumUnits": 1,
+    "mountDelayMs": 400,
+    "handoverOverlapMs": 0
+  },
+  "alternateValve": {
+    "port": 2,
+    "mainAvailableAt": 4200,
+    "clearHoseMl": 300,
+    "flowMlSec": 330
+  }
 }

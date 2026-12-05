@@ -262,7 +262,7 @@
       }
     },
     {
-      "device": "main-counter",
+      "device": "mobile-one",
       "at": 1180,
       "kind": "count",
       "body": {
@@ -337,6 +337,49 @@
         "boot": 7,
         "monotonicMs": 3100,
         "utcMs": 1799539203100
+      }
+    },
+    {
+      "device": "reference",
+      "at": 1450,
+      "kind": "reference",
+      "body": {
+        "sensor": "ref-11",
+        "meter": "cart-one",
+        "bins": [
+          1
+        ],
+        "mounted": true,
+        "from": 8360
+      }
+    },
+    {
+      "device": "main-counter",
+      "at": 1470,
+      "kind": "count",
+      "body": {
+        "meter": "main",
+        "port": 2,
+        "fromMs": 6550,
+        "toMs": 8050,
+        "litres": 0.44,
+        "particles": [
+          16,
+          6
+        ],
+        "warm": true
+      }
+    },
+    {
+      "device": "flow-pump",
+      "at": 1480,
+      "kind": "flow",
+      "body": {
+        "meter": "main",
+        "beginMs": 5600,
+        "endMs": 6500,
+        "volumeMl": 305,
+        "quality": "known"
       }
     }
   ]
