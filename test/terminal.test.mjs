@@ -37,4 +37,4 @@ test('终端在本机连接后发送完整 JSON 行并能收到回复', async ()
 });
 
 const configFacts = [["ports.1.hoseMl", 300], ["windows.0.minMl", 350], ["crossChecks.0.bins.1", 1]];
-const signalFacts = [[0, "fix"], [12, "count"]];
+const signalFacts = [[0, "fix"], [15, "localTick"]];

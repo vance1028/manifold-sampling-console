@@ -82,5 +82,41 @@
       "maxGapMs": 200
     }
   ],
-  "runDate": "2027-01-10"
+  "runDate": "2027-01-10",
+  "requests": [
+    {
+      "station": "west-feed",
+      "bins": [
+        0.5,
+        1
+      ],
+      "fixture": "main",
+      "earliestMs": 500,
+      "latestMs": 6800
+    },
+    {
+      "station": "sealed-table",
+      "bins": [
+        0.5,
+        1
+      ],
+      "fixture": "cart-one",
+      "earliestMs": 4000,
+      "latestMs": 10000
+    }
+  ],
+  "cartMoves": [
+    {
+      "cart": "C1",
+      "from": "parking",
+      "to": "sealed-table",
+      "durationMs": 420
+    },
+    {
+      "cart": "C1",
+      "from": "sealed-table",
+      "to": "door",
+      "durationMs": 540
+    }
+  ]
 }

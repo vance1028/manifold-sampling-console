@@ -11,3 +11,6 @@
 {"kind": "count", "body": {"meter": "main", "fromMs": 3100, "toMs": 5600, "litres": 0.31, "particles": [26, 8], "warm": true}}
 {"kind": "flow", "body": {"meter": "cart-one", "beginMs": 4900, "endMs": 8400, "volumeMl": 365, "quality": "known"}}
 {"kind": "count", "body": {"meter": "cart-one", "fromMs": 4900, "toMs": 8400, "litres": 0.365, "particles": [18, 4], "warm": true}}
+{"kind": "flow", "body": {"meter": "main", "beginMs": 5600, "endMs": 6600, "volumeMl": 150, "quality": "known"}}
+{"kind": "count", "body": {"meter": "main", "fromMs": 5600, "toMs": 6600, "litres": 0.15, "particles": [9, 3], "warm": true}}
+{"kind": "localTick", "body": {"meter": "cart-one", "boot": 7, "monotonicMs": 3100, "utcMs": 1799539203100}}
