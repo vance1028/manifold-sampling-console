@@ -1,0 +1,343 @@
+{
+  "devices": [
+    {
+      "id": "valve-box",
+      "wire": "line",
+      "boot": 10,
+      "history": 8,
+      "commandHistory": 1,
+      "commands": [
+        "open",
+        "close"
+      ]
+    },
+    {
+      "id": "main-counter",
+      "wire": "length",
+      "boot": 7,
+      "history": 16,
+      "commandHistory": 3,
+      "commands": [
+        "sample",
+        "pause"
+      ]
+    },
+    {
+      "id": "flow-pump",
+      "wire": "line",
+      "boot": 5,
+      "history": 15,
+      "commandHistory": 1,
+      "commands": []
+    },
+    {
+      "id": "mobile-one",
+      "wire": "length",
+      "boot": 9,
+      "history": 14,
+      "commandHistory": 3,
+      "commands": [
+        "assign",
+        "capture"
+      ]
+    },
+    {
+      "id": "mobile-two",
+      "wire": "line",
+      "boot": 3,
+      "history": 10,
+      "commandHistory": 1,
+      "commands": [
+        "assign"
+      ]
+    },
+    {
+      "id": "reference",
+      "wire": "length",
+      "boot": 11,
+      "history": 8,
+      "commandHistory": 2,
+      "commands": [
+        "verify"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "device": "valve-box",
+      "at": 100,
+      "kind": "fix",
+      "body": {
+        "station": "west-feed",
+        "port": 1,
+        "meter": "main",
+        "hoseMl": 125,
+        "session": 3
+      }
+    },
+    {
+      "device": "valve-box",
+      "at": 190,
+      "kind": "valve",
+      "body": {
+        "manifold": "M1",
+        "port": 1,
+        "phase": "open",
+        "monotonicMs": 500
+      }
+    },
+    {
+      "device": "flow-pump",
+      "at": 280,
+      "kind": "flow",
+      "body": {
+        "meter": "main",
+        "beginMs": 500,
+        "endMs": 1500,
+        "volumeMl": 100,
+        "quality": "known"
+      }
+    },
+    {
+      "device": "flow-pump",
+      "at": 370,
+      "kind": "flow",
+      "body": {
+        "meter": "main",
+        "beginMs": 1500,
+        "endMs": 2200,
+        "volumeMl": 0,
+        "quality": "missing"
+      }
+    },
+    {
+      "device": "main-counter",
+      "at": 460,
+      "kind": "count",
+      "body": {
+        "meter": "main",
+        "fromMs": 2200,
+        "toMs": 3100,
+        "litres": 0.19,
+        "particles": [
+          14,
+          5
+        ],
+        "warm": true
+      }
+    },
+    {
+      "device": "mobile-one",
+      "at": 550,
+      "kind": "rack",
+      "body": {
+        "cart": "C1",
+        "stations": [
+          "sealed-table",
+          "door"
+        ],
+        "meter": "cart-one",
+        "session": 7
+      }
+    },
+    {
+      "device": "valve-box",
+      "at": 640,
+      "kind": "fix",
+      "body": {
+        "station": "sealed-table",
+        "port": 1,
+        "meter": "cart-one",
+        "hoseMl": 140,
+        "session": 7
+      }
+    },
+    {
+      "device": "flow-pump",
+      "at": 730,
+      "kind": "flow",
+      "body": {
+        "meter": "cart-one",
+        "beginMs": 4100,
+        "endMs": 4900,
+        "volumeMl": 135,
+        "quality": "known"
+      }
+    },
+    {
+      "device": "flow-pump",
+      "at": 820,
+      "kind": "flow",
+      "body": {
+        "meter": "main",
+        "beginMs": 2200,
+        "endMs": 3100,
+        "volumeMl": 190,
+        "quality": "known"
+      }
+    },
+    {
+      "device": "reference",
+      "at": 872,
+      "kind": "reference",
+      "body": {
+        "sensor": "ref-11",
+        "meter": "main",
+        "bins": [
+          0.5,
+          1
+        ],
+        "mounted": true,
+        "from": 3300
+      }
+    },
+    {
+      "device": "flow-pump",
+      "at": 910,
+      "kind": "flow",
+      "body": {
+        "meter": "main",
+        "beginMs": 3100,
+        "endMs": 5600,
+        "volumeMl": 310,
+        "quality": "known"
+      }
+    },
+    {
+      "device": "mobile-one",
+      "at": 952,
+      "kind": "count",
+      "body": {
+        "meter": "cart-one",
+        "fromMs": 8600,
+        "toMs": 9900,
+        "litres": 0.34,
+        "particles": [
+          14,
+          2
+        ],
+        "warm": true
+      }
+    },
+    {
+      "device": "main-counter",
+      "at": 1000,
+      "kind": "count",
+      "body": {
+        "meter": "main",
+        "fromMs": 3100,
+        "toMs": 5600,
+        "litres": 0.31,
+        "particles": [
+          26,
+          8
+        ],
+        "warm": true
+      }
+    },
+    {
+      "device": "flow-pump",
+      "at": 1090,
+      "kind": "flow",
+      "body": {
+        "meter": "cart-one",
+        "beginMs": 4900,
+        "endMs": 8400,
+        "volumeMl": 365,
+        "quality": "known"
+      }
+    },
+    {
+      "device": "reference",
+      "at": 1100,
+      "kind": "reference",
+      "body": {
+        "sensor": "ref-11",
+        "meter": "cart-one",
+        "bins": [
+          1
+        ],
+        "mounted": true,
+        "from": 8460
+      }
+    },
+    {
+      "device": "main-counter",
+      "at": 1180,
+      "kind": "count",
+      "body": {
+        "meter": "cart-one",
+        "fromMs": 4900,
+        "toMs": 8400,
+        "litres": 0.365,
+        "particles": [
+          18,
+          4
+        ],
+        "warm": true
+      }
+    },
+    {
+      "device": "flow-pump",
+      "at": 1250,
+      "kind": "flow",
+      "body": {
+        "meter": "cart-one",
+        "beginMs": 8600,
+        "endMs": 9900,
+        "volumeMl": 340,
+        "quality": "known"
+      }
+    },
+    {
+      "device": "flow-pump",
+      "at": 1270,
+      "kind": "flow",
+      "body": {
+        "meter": "main",
+        "beginMs": 5600,
+        "endMs": 6600,
+        "volumeMl": 150,
+        "quality": "known"
+      }
+    },
+    {
+      "device": "valve-box",
+      "at": 1280,
+      "kind": "valve",
+      "body": {
+        "manifold": "M1",
+        "port": 2,
+        "phase": "open",
+        "monotonicMs": 4050
+      }
+    },
+    {
+      "device": "main-counter",
+      "at": 1360,
+      "kind": "count",
+      "body": {
+        "meter": "main",
+        "fromMs": 5600,
+        "toMs": 6600,
+        "litres": 0.15,
+        "particles": [
+          9,
+          3
+        ],
+        "warm": true
+      }
+    },
+    {
+      "device": "mobile-two",
+      "at": 1450,
+      "kind": "localTick",
+      "body": {
+        "meter": "cart-one",
+        "boot": 7,
+        "monotonicMs": 3100,
+        "utcMs": 1799539203100
+      }
+    }
+  ]
+}
